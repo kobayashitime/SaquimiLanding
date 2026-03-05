@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#12507F"/>
+  <!-- Water drop shape (isotipo approximation) -->
+  <path d="M16 5 C16 5 8 15 8 21 C8 25.4 11.6 28 16 28 C20.4 28 24 25.4 24 21 C24 15 16 5 16 5Z" fill="#29DEA1"/>
+  <!-- Small highlight for depth -->
+  <ellipse cx="13.5" cy="18" rx="2" ry="3.5" fill="rgba(255,255,255,0.22)" transform="rotate(-20 13.5 18)"/>
+</svg>

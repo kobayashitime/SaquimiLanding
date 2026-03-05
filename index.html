@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon — JS en script.js recorta el padding transparente del PNG
+       y regenera el icono en 64×64 para que se vea más grande en la pestaña -->
+  <link rel="icon" type="image/png" id="faviconLink" href="assets/img/01. Logotipos/Isotipo original.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/01. Logotipos/Isotipo original.png">
+
+  <!-- ==========================================
+  SEO TITLE: keyword primero para Google Ads
+  y posicionamiento orgánico
+  ========================================== -->
+  <title>Sistemas de Tratamiento de Agua Industrial | SAQUIMI</title>
+  <meta name="description"
+    content="SAQUIMI: especialistas en sistemas de tratamiento de agua industrial. Diagnóstico técnico para chillers, torres de enfriamiento, calderas y compresores. ISO 9001:2015 · +30 años de experiencia.">
+  <link rel="canonical" href="https://www.saquimi.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.saquimi.com/">
+  <meta property="og:title" content="Sistemas de Tratamiento de Agua Industrial | SAQUIMI">
+  <meta property="og:description"
+    content="Especialistas en sistemas de tratamiento de agua industrial. Diagnóstico técnico para chillers, torres de enfriamiento y calderas. ISO 9001:2015.">
+  <meta property="og:image" content="assets/img/og-saquimi.jpg">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="SAQUIMI">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sistemas de Tratamiento de Agua Industrial | SAQUIMI">
+  <meta name="twitter:description"
+    content="Especialistas en sistemas de tratamiento de agua industrial. Diagnóstico técnico. ISO 9001:2015.">
+  <meta name="twitter:image" content="assets/img/og-saquimi.jpg">
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "SAQUIMI",
+  "description": "Especialistas en sistemas de tratamiento de agua industrial: chillers, torres de enfriamiento, calderas y compresores. ISO 9001:2015.",
+  "url": "https://www.saquimi.com",
+  "telephone": "+523331322700",
+  "email": "contacto@saquimi.com.mx",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Agua Bendita 8505 int. 10-A, Agua Blanca Sur",
+    "addressLocality": "Zapopan",
+    "addressRegion": "Jalisco",
+    "postalCode": "45235",
+    "addressCountry": "MX"
+  },
+  "image": "https://www.saquimi.com/assets/img/og-saquimi.jpg",
+  "currenciesAccepted": "MXN",
+  "priceRange": "$$",
+  "areaServed": {
+    "@type": "Country",
+    "name": "México"
+  },
+  "sameAs": []
+}
+</script>
+
+  <!-- ==========================================
+  GOOGLE TAG MANAGER — Instrucciones de instalación:
+  1. Ve a tagmanager.google.com y crea un contenedor Web
+  2. Copia el ID del contenedor (formato GTM-XXXXXXX)
+  3. Reemplaza AMBAS ocurrencias de GTM-XXXXXXX en este archivo:
+     a) El snippet <script> de abajo (en el <head>)
+     b) El <noscript> justo después de <body>
+  4. Descomenta los dos bloques
+
+  Eventos ya instrumentados en script.js (listos para crear Triggers en GTM):
+    cta_click       → cualquier elemento con data-track=""
+    form_start      → primer campo completado en #contactForm
+    form_submit     → envío exitoso del formulario principal
+    wa_widget_open  → apertura del widget de WhatsApp
+    wa_form_submit  → envío del microformulario de WhatsApp
+    scroll_depth    → 25 / 50 / 75 / 90 % de la página
+    section_view    → cuando cada sección entra al viewport
+    product_click   → click en tarjeta de producto [data-product]
+    faq_open        → apertura de pregunta del FAQ
+    contact_click   → click en tel: o mailto:
+    social_click    → click en redes sociales
+    menu_open       → apertura del menú mobile
+  ========================================== -->
+  <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');</script> -->
+
+  <!-- ==========================================
+  PENDIENTE — valores por reemplazar en script.js:
+
+  1. WEBHOOK_FORM  → URL del webhook Zapier para el formulario principal de contacto
+  2. WEBHOOK_WA    → URL del webhook Zapier para el microformulario del widget WhatsApp
+  3. TUNUMERODEWHATSAPP → Número en formato internacional sin + (ej. 523312345678)
+  4. GTM-XXXXXXX   → ID de contenedor Google Tag Manager (en los dos snippets de GTM)
+
+  Todos los cambios están en script.js líneas ~160-170 (webhooks y WA)
+  y en el bloque GTM de este <head>.
+  ========================================== -->
+  <link rel="stylesheet" href="styles.css?v=31">
+</head>
+
+<body>
+
+  <!-- GTM noscript — descomenta y reemplaza GTM-XXXXXXX con tu ID de contenedor -->
+  <!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> -->
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a href="#inicio" class="nav-logo">
+      <img src="assets/img/01. Logotipos/Logotipo original.png" alt="SAQUIMI" class="nav-logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#soluciones">Soluciones</a></li>
+      <li><a href="#testimoniales">Testimoniales</a></li>
+      <li><a href="#faq">Preguntas frecuentes</a></li>
+      <li><a href="#contactanos" class="nav-cta" data-track="cta-nav-diagnostico">Agenda tu diagnóstico</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio" onclick="closeMobile()">Inicio</a>
+    <a href="#soluciones" onclick="closeMobile()">Soluciones</a>
+    <a href="#testimoniales" onclick="closeMobile()">Testimoniales</a>
+    <a href="#faq" onclick="closeMobile()">Preguntas frecuentes</a>
+    <a href="#contactanos" onclick="closeMobile()">Agenda tu diagnóstico</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="inicio" data-section="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <canvas id="heroCanvas" class="hero-particles"></canvas>
+      <img src="assets/img/03. Gráficos complementarios/Molécula 1.png" alt="" aria-hidden="true"
+        class="hero-deco-mol hero-mol-1">
+      <img src="assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+        class="hero-deco-mol hero-mol-2">
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">Especialistas en tratamiento químico de agua industrial</div>
+        <h1 class="hero-title">
+          Optimiza la eficiencia de tus equipos con soluciones integrales para el
+          <span class="highlight">tratamiento del agua</span>
+        </h1>
+        <div class="hero-actions">
+          <a href="#heroForm" class="btn btn-primary" data-track="cta-hero-diagnostico">Agenda tu diagnóstico →</a>
+          <a href="#productos" class="btn btn-white" style="color:var(--navy)" data-track="cta-hero-soluciones">Ver
+            soluciones</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">+30</span>
+            <div class="stat-label">Años de experiencia</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">ISO 9001</span>
+            <div class="stat-label">Empresa certificada</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Sí</span>
+            <div class="stat-label">Soporte técnico</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-form-col" id="heroForm">
+        <div class="hero-form-card">
+          <p class="hero-form-title">Agenda tu diagnóstico</p>
+          <p class="hero-form-subtitle">Una llamada es suficiente. Te decimos qué está pasando en tu sistema.</p>
+          <form id="heroContactForm" onsubmit="handleSubmit(event)" data-form="hero-diagnostico">
+            <div class="form-group">
+              <label for="hNombre">Nombre completo *</label>
+              <input type="text" id="hNombre" name="nombre" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="form-group">
+              <label for="hEmpresa">Empresa *</label>
+              <input type="text" id="hEmpresa" name="empresa" placeholder="Nombre de tu empresa" required>
+            </div>
+            <div class="form-group">
+              <label for="hEmail">Correo electrónico *</label>
+              <input type="email" id="hEmail" name="email" placeholder="correo@empresa.com" required>
+            </div>
+            <div class="form-group">
+              <label for="hTelefono">Teléfono</label>
+              <input type="tel" id="hTelefono" name="telefono" placeholder="+52 (33) 0000-0000">
+            </div>
+            <div class="form-group">
+              <label for="hComentarios">Comentarios (opcional)</label>
+              <textarea id="hComentarios" name="comentarios" rows="2"
+                placeholder="Cuéntanos sobre tu sistema..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit" data-track="hero-form-submit"><span>Solicitar diagnóstico
+                →</span></button>
+            <p class="form-note">Al enviar aceptas nuestra política de privacidad y el tratamiento de tus datos para
+              fines relacionados con la consulta.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" onclick="document.querySelector('#logos').scrollIntoView({behavior:'smooth'})">
+      <span>Scroll</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <div id="logos" class="logos-section" style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-2" style="left:2%;top:10%;position:absolute;">
+    <div class="logos-label">Industrias que confían en SAQUIMI</div>
+    <div class="logos-track-wrap">
+      <div class="logos-track">
+        <div class="logo-item">AUTOMOTRIZ</div>
+        <div class="logo-item">FARMACÉUTICA</div>
+        <div class="logo-item">PETROQUÍMICA</div>
+        <div class="logo-item">ALIMENTICIA</div>
+        <div class="logo-item">ENERGÍA</div>
+        <div class="logo-item">METALMECÁNICA</div>
+        <div class="logo-item">QUÍMICA</div>
+        <div class="logo-item">TEXTIL</div>
+        <div class="logo-item">PLÁSTICO</div>
+        <div class="logo-item">AUTOMOTRIZ</div>
+        <div class="logo-item">FARMACÉUTICA</div>
+        <div class="logo-item">PETROQUÍMICA</div>
+        <div class="logo-item">ALIMENTICIA</div>
+        <div class="logo-item">ENERGÍA</div>
+        <div class="logo-item">METALMECÁNICA</div>
+        <div class="logo-item">QUÍMICA</div>
+        <div class="logo-item">TEXTIL</div>
+        <div class="logo-item">PLÁSTICO</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFICIOS -->
+  <section id="soluciones" data-section="soluciones" style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 3.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-1" style="top:5%;right:2%;position:absolute;">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 1.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-3" style="top:40%;left:0%;position:absolute;opacity:0.05;">
+    <div class="section-header reveal">
+      <div class="section-tag">Beneficios</div>
+      <h2 class="section-title">Por qué elegir SAQUIMI</h2>
+      <p class="section-subtitle">Soluciones especializadas que protegen tu inversión, optimizan tu operación y cumplen
+        con las normativas más exigentes.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal reveal-delay-1">
+        <div class="benefit-icon"><img src="assets/img/05. Iconografía/Icono 2 - Azul.png" alt=""
+            class="benefit-icon-img"></div>
+        <h3 class="benefit-title">Maximiza la vida útil de tus equipos</h3>
+        <p class="benefit-text">Protege tus sistemas de enfriamiento y térmicos de la corrosión, incrustación y agua
+          contaminada con nuestros tratamientos químicos especializados. Aumenta la vida útil de tus equipos y reduce
+          los costos operativos.</p>
+      </div>
+      <div class="benefit-card reveal reveal-delay-2">
+        <div class="benefit-icon"><img src="assets/img/05. Iconografía/Icono 6 - Azul.png" alt=""
+            class="benefit-icon-img"></div>
+        <h3 class="benefit-title">Eficiencia operativa y ahorro energético</h3>
+        <p class="benefit-text">Optimiza el rendimiento de tus chillers, torres de enfriamiento y calderas, reduciendo
+          el consumo de energía y los costos operativos.</p>
+      </div>
+      <div class="benefit-card reveal reveal-delay-3">
+        <div class="benefit-icon"><img src="assets/img/05. Iconografía/Icono 3 - Azul.png" alt=""
+            class="benefit-icon-img"></div>
+        <h3 class="benefit-title">Mantenimiento preventivo de alta calidad</h3>
+        <p class="benefit-text">Evita costosos paros no programados con nuestro servicio integral de mantenimiento
+          preventivo y dosificación química.</p>
+      </div>
+      <div class="benefit-card reveal reveal-delay-4">
+        <div class="benefit-icon"><img src="assets/img/05. Iconografía/Icono 12 - Azul.png" alt=""
+            class="benefit-icon-img"></div>
+        <h3 class="benefit-title">Reportes y seguimiento continuo</h3>
+        <p class="benefit-text">Entregamos informes periódicos con parámetros físico-químicos, hallazgos y
+          recomendaciones para que
+          siempre tengas visibilidad del estado de tus sistemas.</p>
+      </div>
+    </div>
+    <div class="benefits-cta reveal">
+      <a href="#contactanos" class="btn btn-secondary" data-track="cta-beneficios-diagnostico">Agenda tu diagnóstico
+        →</a>
+    </div>
+  </section>
+
+  <!-- SECTORES -->
+  <section id="productos" class="casos-section" data-section="productos">
+    <div class="casos-bg-pattern"></div>
+    <img src="assets/img/03. Gráficos complementarios/Molécula 3.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-1" style="top:8%;left:2%;position:absolute;opacity:0.07;">
+    <div class="section-header reveal">
+      <div class="section-tag">Productos</div>
+      <h2 class="section-title">Formulaciones para cada sistema industrial</h2>
+      <p class="section-subtitle">Contamos con líneas de productos químicos especializados para los sistemas críticos de
+        tu planta. Cada formulación protege tu equipo desde el agua que lo alimenta.</p>
+    </div>
+    <div class="productos-carousel-wrap" id="productosCarouselWrap">
+      <div class="productos-viewport">
+        <div class="casos-grid" id="productosTrack">
+          <div class="caso-card" data-product="tren-enfriamiento">
+            <div class="caso-photo">
+              <img src="assets/Productos/Tren de enfriamiento.png" alt="Torre de enfriamiento" loading="lazy">
+            </div>
+            <h3 class="caso-title">Torre de enfriamiento</h3>
+            <p class="caso-text">La incrustación y la corrosión se acumulan en silencio hasta detener la producción.
+              Nuestros inhibidores de corrosión, antiincrustantes y biocidas mantienen el ciclo estable y el consumo de
+              agua bajo control.</p>
+          </div>
+          <div class="caso-card" data-product="chillers">
+            <div class="caso-photo">
+              <img src="assets/Productos/Chiller.png" alt="Chillers" loading="lazy">
+            </div>
+            <h3 class="caso-title">Chillers</h3>
+            <p class="caso-text">Un chiller con circuitos sucios trabaja más para dar menos frío. Nuestros programas
+              para circuitos abiertos y cerrados mitigan la corrosión e incrustaciones, manteniendo la transferencia
+              térmica en su punto óptimo y reduciendo el consumo eléctrico.</p>
+          </div>
+          <div class="caso-card" data-product="calderas">
+            <div class="caso-photo">
+              <img src="assets/Productos/Caldera2.jpg" alt="Calderas" loading="lazy">
+            </div>
+            <h3 class="caso-title">Calderas</h3>
+            <p class="caso-text">Incrustación en caldera equivale a más combustible para menos vapor. Con secuestrantes
+              de oxígeno, antiincrustantes y controladores de pH protegemos el sistema completo: caldera, líneas de
+              vapor y retorno de condensado.</p>
+          </div>
+          <div class="caso-card" data-product="compresores">
+            <div class="caso-photo">
+              <img src="assets/Productos/Compresores.png" alt="Compresores" loading="lazy">
+            </div>
+            <h3 class="caso-title">Compresores</h3>
+            <p class="caso-text">La oxidación interna reduce la eficiencia y acorta la vida útil. Nuestros tratamientos
+              inhibidores protegen superficies metálicas, reducen el desgaste y mantienen la presión de operación en
+              parámetros seguros.</p>
+          </div>
+          <div class="caso-card" data-product="enfriamiento-adiabatico">
+            <div class="caso-photo">
+              <img src="assets/Productos/Enfriamiento adiabático.png" alt="Enfriamiento adiabático" loading="lazy">
+            </div>
+            <h3 class="caso-title">Sistemas adiabáticos</h3>
+            <p class="caso-text">Eficientes energéticamente, pero muy vulnerables a la incrustación si el agua no está
+              controlada. Nuestros programas preventivos mantienen limpios los paneles, garantizando que el flujo de
+              aire y la eficiencia térmica no caiga y tus costos de energía se mantengan bajos (sin paros inesperados).
+            </p>
+          </div>
+          <div class="caso-card" data-product="osmosis-inversa">
+            <div class="caso-photo">
+              <img src="assets/Productos/SistemaOsmosisInversa2.png" alt="Ósmosis inversa" loading="lazy">
+            </div>
+            <h3 class="caso-title">Ósmosis inversa</h3>
+            <p class="caso-text">Las membranas se deterioran por fouling orgánico, incrustaciones minerales y
+              variaciones de pH. Con antiincrustantes específicos para RO y acondicionamiento del agua de alimentación,
+              prolongamos su vida útil y mantenemos el flujo de permeado estable.</p>
+          </div>
+          <div class="caso-card" data-product="torres-filtrado">
+            <div class="caso-photo">
+              <img src="assets/Productos/Torres de filtrado.png" alt="Torres de filtrado" loading="lazy">
+            </div>
+            <h3 class="caso-title">Tren de filtración</h3>
+            <p class="caso-text">Cuando los filtros se saturan o tapan, la turbidez sube y los sólidos suspendidos dañan
+              las bombas, válvulas e intercambiadores. Nuestros coagulantes y floculantes especializados optimizan la
+              filtración y protegen todos los equipos aguas abajo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="productos-controls" id="productosControls">
+        <button class="carousel-arrow productos-arrow" id="productosPrev" aria-label="Producto anterior">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <div class="carousel-dots productos-dots" id="productosDots"></div>
+        <button class="carousel-arrow productos-arrow" id="productosNext" aria-label="Siguiente producto">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="casos-cta reveal">
+      <a href="#contactanos" class="btn btn-primary" data-track="cta-productos-diagnostico">Agenda tu diagnóstico →</a>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="pasos-section" id="proceso" data-section="proceso" style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 1.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-md deco-anim-2" style="top:8%;right:1%;position:absolute;">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-1" style="top:45%;right:3%;position:absolute;">
+    <div class="section-header reveal">
+      <div class="section-tag">Proceso</div>
+      <h2 class="section-title">Paso a paso con SAQUIMI</h2>
+      <p class="section-subtitle">Un proceso claro, sistemático y orientado a resultados para cada cliente.</p>
+    </div>
+    <div class="pasos-timeline">
+      <div class="pasos-line"></div>
+      <div class="paso reveal reveal-delay-1">
+        <div class="paso-num">01</div>
+        <div class="paso-content">
+          <h3 class="paso-title">Consulta inicial</h3>
+          <p class="paso-text">Inicia el proceso con una consulta personalizada. Nuestro equipo evaluará tus necesidades
+            y ofrecerá la mejor solución adaptada a tu sistema.</p>
+        </div>
+      </div>
+      <div class="paso reveal reveal-delay-2">
+        <div class="paso-num">02</div>
+        <div class="paso-content">
+          <h3 class="paso-title">Análisis técnico y diagnóstico</h3>
+          <p class="paso-text">Realizamos un análisis físico-químico detallado del agua y evalúamos los equipos en tu
+            planta, diseñando un plan de acción.</p>
+        </div>
+      </div>
+      <div class="paso reveal reveal-delay-3">
+        <div class="paso-num">03</div>
+        <div class="paso-content">
+          <h3 class="paso-title">Implementación de soluciones</h3>
+          <p class="paso-text">Diseñamos soluciones especializadas con base a los análisis previamente realizados, como
+            tratamientos químicos y mantenimiento preventivo.</p>
+        </div>
+      </div>
+      <div class="paso reveal reveal-delay-4">
+        <div class="paso-num">04</div>
+        <div class="paso-content">
+          <h3 class="paso-title">Mantenimiento continuo y soporte</h3>
+          <p class="paso-text">Brindamos servicio preventivo constante y soporte continuo mediante visitas programadas.
+          </p>
+        </div>
+      </div>
+      <div class="paso reveal reveal-delay-1">
+        <div class="paso-num">05</div>
+        <div class="paso-content">
+          <h3 class="paso-title">Mejora continua</h3>
+          <p class="paso-text">Evaluamos constantemente los parámetros de tu agua industrial para optimizar su
+            eficiencia a largo plazo.</p>
+        </div>
+      </div>
+      <div class="paso reveal reveal-delay-2">
+        <div class="paso-num">06</div>
+        <div class="paso-content">
+          <h3 class="paso-title">Reporte mensual</h3>
+          <p class="paso-text">Cada mes realizamos un reporte general con hallazgos, parámetros, propuestas y
+            recomendaciones para mantener tus sistemas en óptimas condiciones.</p>
+        </div>
+      </div>
+    </div>
+    <div class="pasos-cta reveal">
+      <a href="#contactanos" class="btn btn-secondary" data-track="cta-proceso-diagnostico">Agenda tu diagnóstico →</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALES -->
+  <section id="testimoniales" data-section="testimoniales" style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-1" style="top:10%;left:1%;position:absolute;">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 1.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-3" style="bottom:8%;left:3%;position:absolute;opacity:0.05;">
+    <div class="section-header reveal">
+      <div class="section-tag">Clientes</div>
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <p class="section-subtitle">Empresas líderes confían en SAQUIMI para optimizar sus operaciones industriales.</p>
+    </div>
+    <div class="testimonials-carousel" id="testimonialsCarousel">
+      <div class="carousel-viewport">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="tc-body">
+              <div class="stars">★★★★★</div>
+              <span class="quote-mark">"</span>
+              <p class="testimonial-text">Llevábamos casi un año con problemas de incrustación en las torres y dos
+                proveedores que no daban con la causa. SAQUIMI hizo el diagnóstico, identificó el problema de dureza en
+                el agua de reposición y en 5 semanas teníamos los parámetros normalizados. El consumo del sistema bajó
+                notablemente ese mismo mes.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">CM</div>
+              <div>
+                <div class="author-name">Carlos M.</div>
+                <div class="author-role">Gerente de operaciones — planta automotriz</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-body">
+              <div class="stars">★★★★★</div>
+              <span class="quote-mark">"</span>
+              <p class="testimonial-text">Lo que más valoro es que cumplen. Llegan en las fechas acordadas, entregan el
+                reporte a la brevedad y si detectan incrustación o variaciones de temperatura te avisan antes de que se
+                convierta en un problema. Llevamos dos años con ellos y ni un paro no programado en todo ese tiempo.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">EP</div>
+              <div>
+                <div class="author-name">Elena P.</div>
+                <div class="author-role">Supervisora de mantenimiento — metalmecánica</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-body">
+              <div class="stars">★★★★★</div>
+              <span class="quote-mark">"</span>
+              <p class="testimonial-text">En farmacéutica el agua es un insumo crítico y cualquier desviación tiene
+                impacto en calidad. SAQUIMI lo entiende sin que tengas que explicarlo. Sus reportes son trazables, los
+                usamos en auditorías internas sin problema. Eso no lo encontré en los proveedores anteriores.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">LG</div>
+              <div>
+                <div class="author-name">Luis G.</div>
+                <div class="author-role">Director de planta — industria farmacéutica</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-body">
+              <div class="stars">★★★★★</div>
+              <span class="quote-mark">"</span>
+              <p class="testimonial-text">Antes tenía tres proveedores distintos para lo que SAQUIMI hace solo. El costo
+                bajó, la coordinación es mucho más simple y los chillers llevan 18 meses sin ningún problema de
+                corrosión. La verdad esperaba más complicaciones al cambiar, pero fue muy fácil hacer la transición.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">SR</div>
+              <div>
+                <div class="author-name">Sandra R.</div>
+                <div class="author-role">Jefa de mantenimiento — industria alimentaria</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-body">
+              <div class="stars">★★★★★</div>
+              <span class="quote-mark">"</span>
+              <p class="testimonial-text">Honestamente tuve mis dudas. Ya había probado antes con otro proveedor de
+                químicos y la experiencia fue mala. Lo que me convenció de SAQUIMI fue el diagnóstico inicial: muy
+                detallado, sin ambigüedades y con propuestas concretas y costeadas. Quedamos con ellos y no me he
+                arrepentido.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">PT</div>
+              <div>
+                <div class="author-name">Pedro T.</div>
+                <div class="author-role">Gerente de infraestructura — planta petroquímica</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-arrow carousel-prev" id="carouselPrev" aria-label="Anterior">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <button class="carousel-arrow carousel-next" id="carouselNext" aria-label="Siguiente">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" data-section="faq" style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 3.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-3" style="bottom:10%;left:2%;position:absolute;">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-2" style="top:15%;right:4%;position:absolute;opacity:0.05;">
+    <div class="section-header reveal">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Preguntas frecuentes</h2>
+      <p class="section-subtitle">Todo lo que necesitas saber sobre nuestros servicios de tratamiento de agua
+        industrial.</p>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Qué tipo de industrias utilizan los servicios de SAQUIMI? <span
+            class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Nuestros servicios están enfocados en industrias que utilizan agua en procesos térmicos y de enfriamiento,
+            como la industria automotriz, farmacéutica, petroquímica, metalmecánica, alimentos y bebidas, y energía.
+            También trabajamos con empresas en sectores como el plástico, textil y químico.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <div class="faq-question">¿Con qué frecuencia necesito realizar el mantenimiento preventivo en mis sistemas de
+          enfriamiento? <span class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Recomendamos un mantenimiento preventivo periódico, adaptado a las necesidades de cada cliente. Las visitas
+            de mantenimiento se realizan dependiendo del uso del sistema y de las condiciones específicas del agua en
+            cada planta.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <div class="faq-question">¿Qué incluye el servicio preventivo de SAQUIMI? <span class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Nuestro servicio preventivo incluye análisis de agua en equipos como torres de enfriamiento, chillers y
+            calderas. También incluye dosificación de productos químicos para estabilización de equipos, limpieza de
+            lodos y verificación de sistemas de filtración, y la entrega de un informe detallado con recomendaciones de
+            mejora.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-3">
+        <div class="faq-question">¿SAQUIMI proporciona productos químicos para tratamiento de agua? <span
+            class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Sí, ofrecemos una variedad de productos químicos especializados. Todos nuestros productos están formulados
+            para optimizar la eficiencia de tus equipos y reducir los costos operativos.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Cómo puedo saber si mis sistemas necesitan tratamiento químico? <span
+            class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Ofrecemos un diagnóstico técnico detallado. Nuestros expertos analizan la calidad del agua y las
+            condiciones de los equipos para determinar si es necesario aplicar un tratamiento químico específico. Este
+            análisis nos permite diseñar un plan de acción a medida para optimizar tus sistemas.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <div class="faq-question">¿Qué sistemas cubren los servicios de SAQUIMI? <span class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Trabajamos con sistemas de enfriamiento como torres de enfriamiento, chillers, intercambiadores de calor,
+            calderas de baja, media y alta presión, equipos periféricos, compresores, y sistemas cerrados.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <div class="faq-question">¿Cómo funcionan las pólizas de mantenimiento con SAQUIMI? <span
+            class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Nuestros servicios se gestionan a través de contratos anuales o mayores, adaptados a las necesidades
+            específicas de cada cliente. Los contratos incluyen un servicio integral de mantenimiento preventivo,
+            tratamientos químicos especializados y soporte continuo.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-3">
+        <div class="faq-question">¿SAQUIMI ofrece soporte postventa? <span class="faq-icon">+</span></div>
+        <div class="faq-answer">
+          <p>Sí, ofrecemos soporte continuo después de la implementación. Nuestro equipo está disponible para cualquier
+            consulta técnica, y realizamos visitas periódicas (aplica en las pólizas) para asegurar que los sistemas
+            sigan funcionando de manera eficiente.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Cómo asegura SAQUIMI la calidad en sus servicios? <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>SAQUIMI está comprometido con la calidad, y por eso seguimos estándares internacionales como la
+            certificación ISO 9001:2015.</p>
+        </div>
+      </div>
+    </div>
+    <div class="faq-cta reveal">
+      <a href="#contactanos" class="btn btn-secondary" data-track="cta-faq-diagnostico">Agenda tu diagnóstico →</a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contactanos" data-section="contacto" style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 2.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-md deco-anim-2" style="top:5%;right:0%;position:absolute;">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 3.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-1" style="bottom:10%;right:3%;position:absolute;opacity:0.05;">
+    <div class="section-header reveal">
+      <div class="section-tag">Contacto</div>
+      <h2 class="section-title">Agenda tu diagnóstico</h2>
+      <p class="section-subtitle">Nuestro equipo de expertos evaluará tus necesidades y te proporcionará una solución
+        adaptada para maximizar la eficiencia de tus equipos.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>¿Por qué contactarnos?</h3>
+        <div class="contact-feature">
+          <div class="contact-feature-icon">⚡</div>
+          <div class="contact-feature-text"><strong>Respuesta rápida</strong><span>Nos comprometemos a darte
+              respuesta rápida</span></div>
+        </div>
+        <div class="contact-feature">
+          <div class="contact-feature-icon">🏆</div>
+          <div class="contact-feature-text"><strong>Soluciones certificadas ISO 9001:2015</strong><span>Calidad y
+              procesos verificados internacionalmente</span></div>
+        </div>
+        <div class="contact-feature">
+          <div class="contact-feature-icon">🔄</div>
+          <div class="contact-feature-text"><strong>Soporte continuo</strong><span>Acompañamiento durante toda la
+              operación</span></div>
+        </div>
+        <div class="contact-feature">
+          <div class="contact-feature-icon">📍</div>
+          <div class="contact-feature-text"><strong>Dirección</strong><span>Agua Bendita 8505 int. 10-A, Agua Blanca
+              Sur, 45235 Zapopan, Jal.</span></div>
+        </div>
+        <div class="contact-feature">
+          <div class="contact-feature-icon">📞</div>
+          <div class="contact-feature-text"><strong>Teléfono</strong><span><a href="tel:3331322700"
+                data-track="click-telefono" style="color:inherit;text-decoration:none;">33 3132 2700</a></span></div>
+        </div>
+        <div class="contact-feature">
+          <div class="contact-feature-icon">✉️</div>
+          <div class="contact-feature-text"><strong>Correo electrónico</strong><span><a
+                href="mailto:contacto@saquimi.com.mx" data-track="click-email"
+                style="color:inherit;text-decoration:none;">contacto@saquimi.com.mx</a></span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-2">
+        <h3>Envía tu solicitud</h3>
+        <p>Completa el formulario y nuestro equipo se pondrá en contacto contigo a la brevedad.</p>
+        <form id="contactForm" onsubmit="handleSubmit(event)" data-form="diagnostico">
+          <div class="form-group">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+          </div>
+          <div class="form-group">
+            <label for="empresa">Empresa *</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico *</label>
+            <input type="email" id="email" name="email" placeholder="correo@empresa.com" required>
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+52 (33) 0000-0000">
+          </div>
+          <div class="form-group">
+            <label for="comentarios">Comentarios / descripción del proyecto (opcional)</label>
+            <textarea id="comentarios" name="comentarios"
+              placeholder="Cuéntanos sobre tu sistema y necesidades..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit" data-track="form-submit-diagnostico"><span>Agenda tu diagnóstico
+              →</span></button>
+          <p class="form-note">Al enviar este formulario, aceptas nuestra política de privacidad y el tratamiento de tus
+            datos para fines relacionados con la consulta y servicio.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="position:relative;overflow:hidden">
+    <img src="assets/img/03. Gráficos complementarios/Molécula 1.png" alt="" aria-hidden="true"
+      class="section-deco deco-mol-sm deco-anim-1" style="top:15%;right:5%;position:absolute;opacity:0.04;">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logos-row">
+          <img src="assets/img/01. Logotipos/Logotipo 2.png" alt="SAQUIMI" class="footer-logo-img">
+          <div class="footer-divider"></div>
+          <img src="assets/img/01. Logotipos/CRC Blanco.png" alt="Química aplicada a resultados" class="footer-crc-img">
+        </div>
+        <p>Especialistas en sistemas de tratamiento de agua industrial para chillers, torres de enfriamiento, calderas y
+          más. Protegemos tus equipos y optimizamos tu operación.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/company/saquimi/" class="social-link" aria-label="LinkedIn"
+            data-track="social-linkedin" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/Saquimimexico" class="social-link" aria-label="Facebook"
+            data-track="social-facebook" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/saquimi_/" class="social-link" aria-label="Instagram"
+            data-track="social-instagram" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-sitemap">
+        <div>
+          <div class="footer-title">Navegación</div>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#soluciones">Soluciones</a></li>
+            <li><a href="#testimoniales">Testimoniales</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#contactanos">Contáctanos</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Servicios</div>
+          <ul class="footer-links">
+            <li><a href="#soluciones">Torres de enfriamiento</a></li>
+            <li><a href="#soluciones">Chillers</a></li>
+            <li><a href="#soluciones">Calderas</a></li>
+            <li><a href="#soluciones">Compresores</a></li>
+            <li><a href="#soluciones">Tratamiento químico</a></li>
+            <li><a href="#soluciones">Mant. preventivo</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Contacto</div>
+          <div class="footer-contact-item">
+            <span>📞</span><a href="tel:3331322700" data-track="click-telefono-footer">33 3132 2700</a>
+          </div>
+          <div class="footer-contact-item">
+            <span>✉️</span><a href="mailto:contacto@saquimi.com.mx"
+              data-track="click-email-footer">contacto@saquimi.com.mx</a>
+          </div>
+          <div class="footer-contact-item">
+            <span>📍</span>
+            <p>Agua Bendita 8505 int. 10-A, Agua Blanca Sur, 45235 Zapopan, Jal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 SAQUIMI. Todos los derechos reservados.</p>
+      <div class="footer-dev-credit">
+        Desarrollado por <a href="https://stratastudio.cloud" target="_blank" rel="noopener noreferrer">Strata
+          Studio</a>
+      </div>
+      <div class="footer-legal">
+        <button class="privacy-link" onclick="openPrivacyModal()" data-track="open-aviso-privacidad">Aviso de
+          privacidad</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP WIDGET -->
+  <div class="wa-btn" id="waBtn">
+    <div class="wa-form" id="waForm">
+      <div class="wa-form-header">
+        <div class="wa-avatar">💧</div>
+        <div>
+          <div class="wa-agent-name">Estamos para atenderte</div>
+          <div class="wa-agent-tagline">Te respondemos a la brevedad</div>
+        </div>
+        <button class="wa-close" onclick="toggleWa()" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="wa-form-body">
+        <div class="wa-bubble">¡Hola! 👋 Déjanos tus datos y en breve uno de nuestros especialistas se pondrá en
+          contacto contigo.</div>
+        <label for="waName">Nombre completo *</label>
+        <input type="text" id="waName" placeholder="Tu nombre">
+        <label for="waEmpresa">Empresa *</label>
+        <input type="text" id="waEmpresa" placeholder="Nombre de tu empresa">
+        <label for="waEmail">Correo electrónico *</label>
+        <input type="email" id="waEmail" placeholder="correo@empresa.com">
+        <label for="waTel">Teléfono *</label>
+        <input type="tel" id="waTel" placeholder="+52 (33) 0000-0000">
+        <label for="waMsg">Comentario o consulta</label>
+        <input type="text" id="waMsg" placeholder="¿En qué podemos ayudarte?">
+        <button class="wa-send-btn" onclick="sendWhatsApp()">
+          <svg width="18" height="18" fill="white" viewBox="0 0 24 24">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+              d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.863L0 24l6.292-1.517A11.942 11.942 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.886 0-3.65-.493-5.18-1.355l-.37-.218-3.836.926.959-3.736-.239-.38A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+          </svg>
+          Enviar por WhatsApp
+        </button>
+      </div>
+    </div>
+    <button class="wa-trigger" onclick="toggleWa()" aria-label="Abrir WhatsApp" data-track="wa-widget-open">
+      <div class="wa-pulse"></div>
+      <svg width="28" height="28" fill="white" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.863L0 24l6.292-1.517A11.942 11.942 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.886 0-3.65-.493-5.18-1.355l-.37-.218-3.836.926.959-3.736-.239-.38A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- PRIVACY MODAL -->
+  <div class="privacy-modal-overlay" id="privacyModal" onclick="closePrivacyOnBg(event)">
+    <div class="privacy-modal-box">
+      <canvas class="privacy-modal-canvas" id="privacyCanvas"></canvas>
+      <button class="privacy-modal-close" onclick="closePrivacyModal()"
+        aria-label="Cerrar aviso de privacidad">✕</button>
+      <div class="privacy-modal-scroll">
+        <div class="privacy-modal-header">
+          <img src="assets/img/01. Logotipos/Isotipo original.png" alt="SAQUIMI" class="privacy-modal-logo">
+          <h2>Aviso de Privacidad</h2>
+          <p class="privacy-modal-company">Servicios y Acondicionamientos Químicos Industriales S.A. de C.V.</p>
+        </div>
+        <div class="privacy-modal-body">
+          <p><strong>SERVICIOS Y ACONDICIONAMIENTOS QUÍMICOS INDUSTRIALES S.A. DE C.V.</strong> (en adelante, el
+            "Responsable"), con domicilio ubicado en <strong>Cerrada Agua Bendita 8505 int. 10-A, Colonia Agua Blanca
+              Sur, C.P. 45235, Zapopan, Jalisco</strong>, es el responsable del uso y protección de sus datos
+            personales, y al respecto le informamos lo siguiente:</p>
+
+          <h3>1. ¿Para qué fines utilizaremos sus datos personales?</h3>
+          <p>Los datos personales que recabamos de usted, los utilizaremos para las siguientes finalidades que son
+            necesarias para el servicio que solicita <strong>(Finalidades Primarias)</strong>:</p>
+          <ul>
+            <li>Proveer los servicios y productos requeridos (sistemas de tratamiento de agua, refacciones,
+              consumibles).</li>
+            <li>Realizar diagnósticos de calidad de agua y visitas técnicas.</li>
+            <li>Elaboración de cotizaciones y propuestas comerciales.</li>
+            <li>Instalación, puesta en marcha y capacitación sobre el uso de equipos.</li>
+            <li>Cumplimiento de garantías y servicios de mantenimiento (preventivo y correctivo).</li>
+            <li>Facturación y cobro (cumplimiento de obligaciones fiscales).</li>
+            <li>Atención a clientes y seguimiento postventa.</li>
+          </ul>
+          <p>De manera adicional, utilizaremos su información personal para las siguientes finalidades que no son
+            necesarias para el servicio solicitado, pero que nos permiten y facilitan brindarle una mejor atención
+            <strong>(Finalidades Secundarias)</strong>:
+          </p>
+          <ul>
+            <li>Envío de promociones, ofertas y boletines informativos.</li>
+            <li>Encuestas de satisfacción y calidad del servicio.</li>
+            <li>Prospección comercial.</li>
+          </ul>
+          <p>En caso de que no desee que sus datos personales sean tratados para estos fines secundarios, usted puede
+            presentar desde este momento un escrito vía correo electrónico manifestando lo anterior.</p>
+
+          <h3>2. ¿Qué datos personales utilizaremos para estos fines?</h3>
+          <p>Para llevar a cabo las finalidades descritas en el presente aviso de privacidad, utilizaremos los
+            siguientes datos personales:</p>
+          <ul>
+            <li><strong>Datos de identificación:</strong> Nombre completo, identificación oficial (INE/Pasaporte).</li>
+            <li><strong>Datos de contacto:</strong> Domicilio (particular, fiscal o de instalación), teléfono fijo,
+              teléfono celular y correo electrónico.</li>
+            <li><strong>Datos fiscales:</strong> Registro Federal de Contribuyentes (RFC), Constancia de Situación
+              Fiscal y domicilio fiscal (para facturación).</li>
+            <li><strong>Datos patrimoniales:</strong> Información bancaria (únicamente en caso de requerir devoluciones
+              o pagos domiciliados, si aplica).</li>
+          </ul>
+
+          <h3>3. Transferencia de Datos</h3>
+          <p>Le informamos que sus datos personales no serán vendidos ni compartidos con terceros ajenos a la operación
+            de la empresa, salvo en los casos estrictamente necesarios para el cumplimiento de obligaciones legales (ej.
+            autoridades fiscales) o para la prestación del servicio (ej. servicios de paquetería para envío de
+            refacciones).</p>
+
+          <h3>4. ¿Cómo puede acceder, rectificar o cancelar sus datos personales, u oponerse a su uso? (Derechos ARCO)
+          </h3>
+          <p>Usted tiene derecho a conocer qué datos personales tenemos de usted, para qué los utilizamos y las
+            condiciones del uso que les damos (Acceso). Asimismo, es su derecho solicitar la corrección de su
+            información personal en caso de que esté desactualizada, sea inexacta o incompleta (Rectificación); que la
+            eliminemos de nuestros registros o bases de datos cuando considere que la misma no está siendo utilizada
+            conforme a los principios, deberes y obligaciones previstas en la normativa (Cancelación); así como oponerse
+            al uso de sus datos personales para fines específicos (Oposición). Estos derechos se conocen como
+            <strong>derechos ARCO</strong>.
+          </p>
+          <p>Para el ejercicio de cualquiera de los derechos ARCO, usted deberá presentar la solicitud respectiva a
+            través del siguiente medio:</p>
+          <ul>
+            <li>📧 Correo electrónico: <a href="mailto:contacto@saquimi.com.mx">contacto@saquimi.com.mx</a></li>
+            <li>📍 Domicilio: Cerrada Agua Bendita 8505 int. 10-A, Colonia Agua Blanca Sur, C.P. 45235, Zapopan,
+              Jalisco.</li>
+          </ul>
+          <p>Su solicitud deberá contener: (I) Nombre del titular y medio para comunicarle la respuesta; (II) Documentos
+            que acrediten su identidad; (III) Descripción clara de los datos personales sobre los que busca ejercer
+            algún derecho; y (IV) Cualquier otro elemento que facilite la localización de los datos.</p>
+
+          <h3>5. Uso de tecnologías de rastreo en nuestro portal de Internet</h3>
+          <p>Le informamos que en nuestra página de internet <a href="https://www.saquimi.com.mx" target="_blank"
+              rel="noopener noreferrer">www.saquimi.com.mx</a> y URL que la contengan, utilizamos cookies, web beacons y
+            otras tecnologías a través de las cuales es posible monitorear su comportamiento como usuario de internet,
+            para brindarle un mejor servicio y experiencia de usuario al navegar en nuestra página.</p>
+
+          <h3>6. Cambios al Aviso de Privacidad</h3>
+          <p>El presente aviso de privacidad puede sufrir modificaciones, cambios o actualizaciones derivadas de nuevos
+            requerimientos legales; de nuestras propias necesidades por los productos o servicios que ofrecemos; de
+            nuestras prácticas de privacidad; de cambios en nuestro modelo de negocio, o por otras causas.</p>
+          <p>Nos comprometemos a mantenerlo informado sobre los cambios que pueda sufrir el presente aviso de
+            privacidad, a través de nuestro sitio web: <a href="https://www.saquimi.com.mx" target="_blank"
+              rel="noopener noreferrer">www.saquimi.com.mx</a></p>
+
+          <p class="privacy-modal-date">Fecha de última actualización: Marzo 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=11"></script>
+</body>
+
+</html>
